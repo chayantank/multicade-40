@@ -26,7 +26,7 @@ Wire up your ESP32 according to these specific pin definitions. If you use diffe
 * **Return to Menu**: At **any** point during **any** game, hold down the Joystick Button (SW) for 3 seconds to trigger a clean exit back to the main menu without needing to reset the hardware.
 
 ## Games Included
-1. Doom (Raycaster)
+1. Doom (Raycaster), ported from [doom-nano](https://github.com/daveruiz/doom-nano)
 2. Tetris
 3. Space Invaders
 4. Pac-Man
@@ -74,3 +74,6 @@ This project uses **PlatformIO**.
 3. Build and Upload (`pio run -t upload`) to your ESP32.
 
 Enjoy the ultimate retro experience on your ESP32!
+
+## Credits
+**Doom** (`src/doom`) is an ESP32 port of [doom-nano](https://github.com/daveruiz/doom-nano) by [daveruiz](https://github.com/daveruiz), a game for the Arduino Uno and Nano. Most of its code is theirs, with display and sound work by [@miracoly](https://github.com/miracoli). The port to the ESP32 and the joystick controls are mine.
