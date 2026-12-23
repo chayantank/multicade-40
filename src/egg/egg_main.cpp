@@ -112,7 +112,7 @@ void loop() {
                 // Check collision with basket (Basket is at Y=110)
                 if (drops[i].y > 110 && drops[i].y < 120) {
                     if (drops[i].x >= basketX && drops[i].x <= basketX + basketW) {
-                        // Caught!
+                        // Caught
                         drops[i].active = false;
                         score++;
                         tone(BUZZER_PIN, 1000, 50);
