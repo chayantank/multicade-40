@@ -1,6 +1,8 @@
-# Multicade 40: The Ultimate ESP32 Arcade Collection
+# Multicade 40
 
-Welcome to **Multicade 40**, an massive collection of 40 classic, retro, and unique arcade games all packed into a single ESP32 microcontroller with a 128x64 OLED display.
+40 small games for one ESP32, a 128x64 OLED screen and a joystick.
+
+This is the older version. [Multicade](https://github.com/chayantank/multicade) has 51 games.
 
 ## Hardware Requirements
 - **ESP32** (Tested on ESP32 Dev Module, 240MHz)
@@ -23,7 +25,7 @@ Wire up your ESP32 according to these specific pin definitions. If you use diffe
 ## Global Navigation
 * **Scroll Menu**: Move Joystick Up/Down to navigate the 40 games.
 * **Select Game**: Press Joystick Button (SW) to start the selected game.
-* **Return to Menu**: At **any** point during **any** game, hold down the Joystick Button (SW) for 3 seconds to trigger a clean exit back to the main menu without needing to reset the hardware.
+* **Return to Menu**: In any game, hold down the Joystick Button (SW) for 3 seconds to go back to the menu.
 
 ## Games Included
 1. Doom (Raycaster), ported from [doom-nano](https://github.com/daveruiz/doom-nano)
@@ -72,8 +74,6 @@ This project uses **PlatformIO**.
 1. Clone the repository.
 2. Open the project folder in VSCode + PlatformIO.
 3. Build and Upload (`pio run -t upload`) to your ESP32.
-
-Enjoy the ultimate retro experience on your ESP32!
 
 ## Credits
 **Doom** (`src/doom`) is an ESP32 port of [doom-nano](https://github.com/daveruiz/doom-nano) by [daveruiz](https://github.com/daveruiz), a game for the Arduino Uno and Nano. Most of its code is theirs, with display and sound work by [@miracoly](https://github.com/miracoli). The port to the ESP32 and the joystick controls are mine.
